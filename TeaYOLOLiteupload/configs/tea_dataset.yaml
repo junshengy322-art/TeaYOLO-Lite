@@ -1,0 +1,16 @@
+# Tea pest and disease dataset configuration
+# Please modify the dataset path before training.
+
+path: /path/to/tea_dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+
+names:
+  0: Tea Grey Blight
+  1: Grey Tea Inchworm Bite Marks
+  2: Tea Tussock Moth Bite Marks
+  3: Tea Leaf Miner
